@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Zepto Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="nav-left">
+      <h1 class="logo">zepto</h1>
+      <nav class="menu">
+        <a href="#">Categories ▾</a>
+        <a href="#">Offers</a>
+        <a href="#">About</a>
+        <a href="#">Help</a>
+        <a href="#">Track Order</a>
+      </nav>
+    </div>
+
+    <div class="nav-right">
+      <div class="search">
+        🔍 <input type="text" placeholder="Search for products...">
+      </div>
+      <div class="cart">🛒<span>0</span></div>
+      <button class="btn-login">Login</button>
+    </div>
+  </header>
+
+  <!-- HERO BANNER -->
+  <section class="banner">
+    <div class="banner-text">
+      <h2>zepto</h2>
+      <h3>10 Minute<br><span>Delivery</span></h3>
+      <p>Groceries. Snacks. More.</p>
+      <button class="btn-yellow">Shop Now →</button>
+    </div>
+
+    <div class="banner-image">
+      <img src="https://imgs.search.brave.com/b9h8mLtYA07DruA-2gsJiHkofVhzhgEPrGjMG7DCOjk/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9hbHBo/YXJlYWNoLnRlY2gv/YmxvZy93cC1jb250/ZW50L3VwbG9hZHMv/MjAyNi8xMS96ZXB0/by0xMC1taW51dGUt/ZGVsaXZlcnktcHJl/c3N1cmUtcmVhbGl0/eS1saXRlLTc2OHg0/MzIud2VicA" alt="Zepto Banner" width="1120" height="250">
+    </div>
+
+  </section>
+
+  <!-- SHOP BY CATEGORY -->
+  <section class="container">
+    <div class="title-row">
+      <h3>Shop by Category</h3>
+      <a href="#">View All →</a>
+    </div>
+
+    <div class="row">
+      <div class="cat-box"><img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-3_9.png" alt="Fruits & Vegetables"><p>Fruits &<br>Vegetables</p></div>
+      <div class="cat-box"><img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-5_4.png" alt="Snacks & Munchies"><p>Snacks &<br>Munchies</p></div>
+      <div class="cat-box"><img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-2_10.png" alt="Dairy & Breakfast"><p>Dairy &<br>Breakfast</p></div>
+      <div class="cat-box"><img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-6_5.png" alt="Beverages"><p>Beverages</p></div>
+      <div class="cat-box"><img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-18.png" alt="Home & Cleaning"><p>Home &<br>Cleaning</p></div>
+      <div class="cat-box"><img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-19.png" alt="Personal Care"><p>Personal<br>Care</p></div>
+      <div class="cat-box"><img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-8_4.png" alt="Bakery & More"><p>Bakery &<br>More</p></div>
+      <div class="cat-box"><div class="dots">•••</div><p>More</p></div>
+    </div>
+  </section>
+
+  <!-- POPULAR PRODUCTS -->
+  <section class="container">
+    <div class="title-row">
+      <h3>Popular Products</h3>
+      <a href="#">View All →</a>
+    </div>
+
+    <div class="row">
+      <div class="card">
+        <span class="discount">30% OFF</span>
+        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/da/cms-assets/cms/product/87966321-3ca9-45e6-b63f-79710d754e48.png" alt="Fresh Apples">
+        <h4>Fresh Apples</h4>
+        <small>(1 kg)</small>
+        <div class="price-box">
+          <span class="price">₹69 <del>₹99</del></span>
+          <button class="btn-add">Add +</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <span class="discount">40% OFF</span>
+        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/da/cms-assets/cms/product/rc-upload-1770963085463-102.png" alt="Lay's Classic">
+        <h4>Lay's Classic</h4>
+        <small>(52 g)</small>
+        <div class="price-box">
+          <span class="price">₹20 <del>₹33</del></span>
+          <button class="btn-add">Add +</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <span class="discount">20% OFF</span>
+        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/da/cms-assets/cms/product/9a4088cc-db19-4add-b3ce-2edd4d09f4ae.png" alt="Amul Taaza Milk">
+        <h4>Amul Taaza Milk</h4>
+        <small>(1 L)</small>
+        <div class="price-box">
+          <span class="price">₹64 <del>₹80</del></span>
+          <button class="btn-add">Add +</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <span class="discount">25% OFF</span>
+        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/da/cms-assets/cms/product/rc-upload-1770356946958-488.png" alt="Coca-Cola">
+        <h4>Coca-Cola</h4>
+        <small>(750 ml)</small>
+        <div class="price-box">
+          <span class="price">₹45 <del>₹60</del></span>
+          <button class="btn-add">Add +</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUPER SAVER BANNER -->
+  <section class="saver-bar">
+    <div class="saver-left">
+      <strong>👑 Zepto Super Saver</strong>
+      <span class="pill-yellow">Up to 60% OFF</span>
+    </div>
+    <p>Big Savings. Bigger Smiles.</p>
+    <button class="btn-yellow">Shop Now →</button>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div>
+      <h2>zepto</h2>
+      <small>India's Fastest Commerce App</small>
+    </div>
+
+    <div class="footer-links">
+      <a href="#">About Us</a> |
+      <a href="#">Careers</a> |
+      <a href="#">Help</a> |
+      <a href="#">T&C</a> |
+      <a href="#">Privacy Policy</a>
+    </div>
+
+    <div class="footer-right">
+      <span>Download App:</span>
+      <button>▶ Google Play</button>
+      <button> App Store</button>
+    </div>
+  </footer>
+
+</body>
+</html>
